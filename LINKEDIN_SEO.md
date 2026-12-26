@@ -58,9 +58,9 @@ Stack: Node.js, NestJS, Express.js, TypeScript, Golang (Gin, gRPC, GORM), React,
 
 Impact:
 • Aquera — 20+ enterprise SaaS connectors on a 380+ app platform; 70% faster HR–IT onboarding
-• Tilli — Monay payments & Beacon invoicing; ~10K RPS readiness; 40% lower API latency
+• Tilli — Monay payments & Beacon invoicing; 30M+ transactions handled; ~10K RPS readiness; 40% lower API latency
 • SarvM.AI — hyper-local grocery / food delivery (Node.js, MongoDB, PostgreSQL)
-• InCommon — SSE on Autodesk Assistant for Revit and AutoCAD
+• Stealth Startup — Senior Software Engineer (Dec 2025–Present)
 
 Education: B.Tech CSE, IIIT Nagpur (CGPA 7.88) · GATE 2022 CSE AIR 1800
 
