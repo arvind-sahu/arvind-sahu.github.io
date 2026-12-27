@@ -5,8 +5,22 @@
     <link>https://arvind-sahu.github.io/</link>
     <description>Official updates for Arvind Kumar Sahu (Arvind Sahu): Node.js, NestJS, Golang, MERN. 6+ years. Bengaluru. gopherarvind · arvind-sahu.</description>
     <language>en-in</language>
-    <lastBuildDate>Sun, 20 Sep 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://arvind-sahu.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hire Arvind Kumar Sahu — senior backend engineer for Node.js, NestJS, Golang and AWS</title>
+      <link>https://arvind-sahu.github.io/hire.html</link>
+      <guid>https://arvind-sahu.github.io/hire.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Services, ways to work together and time-zone overlap for teams in the US, UK and Europe. Full-time or contract.</description>
+    </item>
+    <item>
+      <title>Backend engineering case studies — legacy modernization, payment latency, SaaS connectors, AI backend</title>
+      <link>https://arvind-sahu.github.io/case-studies.html</link>
+      <guid>https://arvind-sahu.github.io/case-studies.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Four pieces of production work: context, what was done, and the measured result.</description>
+    </item>
     <item>
       <title>Official profiles of Arvind Kumar Sahu — GitHub, LinkedIn, LeetCode, ORCID</title>
       <link>https://arvind-sahu.github.io/profiles.html</link>
