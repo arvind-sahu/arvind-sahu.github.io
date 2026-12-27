@@ -53,3 +53,23 @@ ul { padding-left: 1.15rem; margin: 0.4rem 0 1rem; }
 @media (max-width: 640px) {
   nav { gap: 0.55rem; }
 }
+
+/* Hire and case-study pages */
+.cta-row { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 1.3rem 0 0.4rem; }
+.cta {
+  display: inline-block; padding: 0.7rem 1.15rem; border-radius: 999px;
+  background: var(--gopher); color: #04121a; font-weight: 650; text-decoration: none;
+}
+.cta.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+.cta:hover { filter: brightness(1.08); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.8rem; margin: 1rem 0 1.2rem; }
+.cards .card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.05rem 1.1rem;
+}
+.cards .card h3 { font-family: Syne, sans-serif; font-size: 1.02rem; color: var(--text); margin-bottom: 0.35rem; }
+.cards .card p { font-size: 0.93rem; }
+.study { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 0.4rem; }
+.study h3 { font-size: 0.82rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--gopher); margin: 1.1rem 0 0.3rem; }
+details { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 0.85rem 1rem; margin: 0.55rem 0; }
+details summary { cursor: pointer; color: var(--text); font-weight: 600; }
+details p { margin-top: 0.5rem; }
