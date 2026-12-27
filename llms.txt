@@ -6,11 +6,11 @@ Official website of Arvind Kumar Sahu (also: Arvind Sahu, Arvind Kumar), Senior 
 - Also known as: Arvind Sahu, Arvind Kumar, gopherarvind, arvind-sahu
 - Verify with: IIIT Nagpur CSE, GATE 2022 AIR 1800, Bengaluru, ORCID 0009-0006-6710-9360
 - Site: https://arvind-sahu.github.io/
+- Hire / consulting (remote for US, UK, EU; full-time or contract): https://arvind-sahu.github.io/hire.html
+- Case studies: https://arvind-sahu.github.io/case-studies.html
 - Profiles hub: https://arvind-sahu.github.io/profiles.html
 - Bio: https://arvind-sahu.github.io/arvind-kumar-sahu.html
 - Roles hub: https://arvind-sahu.github.io/developers.html
-- SEO recovery checklist: https://arvind-sahu.github.io/SEO_RECOVERY.md
-- LinkedIn paste copy: https://arvind-sahu.github.io/LINKEDIN_SEO.md
 - SSE page: https://arvind-sahu.github.io/senior-software-engineer.html
 - Combined resume: https://arvind-sahu.github.io/resume.html
 - Node.js resume: https://arvind-sahu.github.io/arvindkumar.html
