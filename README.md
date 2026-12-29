@@ -3,6 +3,8 @@
 **This is the official website of Arvind Kumar Sahu** (`Arvind Sahu` / `gopherarvind` / `arvind-sahu`). **6+ years.** IIIT Nagpur · GATE 2022 AIR 1800 · Bengaluru.
 
 - Live: [https://arvind-sahu.github.io](https://arvind-sahu.github.io/)
+- Hire: [hire.html](https://arvind-sahu.github.io/hire.html) — services, ways to work together, time-zone overlap for US, UK and EU teams
+- Case studies: [case-studies.html](https://arvind-sahu.github.io/case-studies.html) — legacy modernization, payment latency, SaaS connectors, AI backend
 - Profiles: [profiles.html](https://arvind-sahu.github.io/profiles.html) — GitHub, LinkedIn, LeetCode, ORCID
 - Bio: [Who is Arvind Kumar Sahu?](https://arvind-sahu.github.io/arvind-kumar-sahu.html)
 - Developer hub: [Node.js / NestJS / Golang / MERN](https://arvind-sahu.github.io/developers.html)
